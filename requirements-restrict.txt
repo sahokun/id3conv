@@ -1,6 +1,6 @@
-coverage==7.17.3
+coverage==7.17.5
 deprecation==2.1.0
 eyed3==0.9.9
 filetype==1.2.0
-packaging==26.3
+packaging==26.4
 toml==0.10.2
